@@ -1,10 +1,10 @@
 # Eyo Android
 
-这个仓库包含 Eyo 的 Android 原生工程和打包脚本，由 [Eyo 总仓](https://github.com/ririv/Eyo) 以 `apps/` 子模块引入。iOS、iPadOS 和桌面应用源码不在本仓。
+这个仓库包含 Eyo 的 Android 原生工程和打包脚本，由 [Eyo 总仓](https://github.com/ririv/Eyo) 以 `apps/` 子模块引入。
 
 ## 工程与构建依赖
 
-Android 工程在 [android-app/](android-app/)，调试构建入口是 `./gradlew :app:assembleDebug`。单独克隆本仓可阅读 Android 源码，但不能独立构建完整应用：还需要总仓所锁定的 `web-ui/`、`agent-core/codex/`、`browser-driver/`、`render-pipeline/`、`git-explorer/` 和 `dictionary-reader/` 等兄弟目录。首批公开不包含全部共享依赖。
+Android 工程在 [android-app/](android-app/)，调试构建入口是 `./gradlew :app:assembleDebug`。
 
 单独构建 Gradle 包前，先在 `web-ui/` 运行 `npm run build:local-app -w @ririv/app-ui` 准备前端资源。
 
