@@ -1,0 +1,9 @@
+    <shortcut
+        android:shortcutId="godot_editor"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:shortcutShortLabel="@string/godot_editor_shortcut">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="@applicationId@"
+            android:targetClass="com.ririv.infinity.godoteditor.GodotEditorShortcutActivity" />
+    </shortcut>

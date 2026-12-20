@@ -1,0 +1,97 @@
+schema_version = 1
+
+[target.android]
+abi = "arm64-v8a"
+api_level = 26
+
+[format.android_apk]
+
+[[components]]
+name = "cpython"
+version = "3.13.12"
+source = { archive = { path = "sdks/python-sdk/vendor/python-runtime/3.13.12/python-exec-3.13.12-aarch64-linux-android.tar.gz", sha256 = "68c22e8690ae0fb271acd066a94fad8eeed069acc24055e06b8c8232f7b40388", format = "tar.gz" } }
+
+[[components.native]]
+file = { source = "bin/python3.13", output = "libpython_exec.so" }
+
+[[components.native]]
+file = { source = "lib/libpython3.13.so", output = "libpython3.13.so" }
+
+[[components.native]]
+file = { source = "lib/libssl_python.so", output = "libssl_python.so" }
+
+[[components.native]]
+file = { source = "lib/libcrypto_python.so", output = "libcrypto_python.so" }
+
+[[components.native]]
+file = { source = "lib/libsqlite3_python.so", output = "libsqlite3_python.so" }
+
+[[components.native]]
+[components.native.files]
+source = "lib/python3.13/lib-dynload/*.so"
+output_prefix = "lib_"
+runtime_link_root = "cpython/3.13/lib/python3.13/lib-dynload"
+exclude = [
+  "lib/python3.13/lib-dynload/_test*.so",
+  "lib/python3.13/lib-dynload/_ctypes_test.*.so",
+  "lib/python3.13/lib-dynload/_xxtestfuzz.*.so",
+  "lib/python3.13/lib-dynload/xxlimited.*.so",
+  "lib/python3.13/lib-dynload/xxlimited_35.*.so",
+  "lib/python3.13/lib-dynload/xxsubtype.*.so",
+]
+
+[[components.assets]]
+[components.assets.tree]
+source = "lib/python3.13"
+destination = "cpython/3.13/lib/python3.13"
+exclude = ["lib-dynload/**", "test/**", "idlelib/idle_test/**"]
+
+[[components.commands]]
+aliases = ["python", "python3", "python3.13"]
+target = { native = "libpython_exec.so" }
+
+[components.environment.fixed]
+PYTHONUTF8 = "1"
+
+[components.environment.paths]
+PYTHONHOME = { asset = "cpython/3.13" }
+
+[components.environment.prepend_paths]
+PATH = [{ commands = true }]
+PYTHONPATH = [
+  { asset = "cpython/3.13/lib/python3.13/lib-dynload" },
+  { asset = "cpython/3.13/lib/python3.13" },
+]
+
+[[components]]
+name = "nodejs"
+version = "25.2.1"
+source = { archive = { path = "runtime-sources/nodejs/25.2.1/nodejs-25.2.1-android-arm64-v8a.tar.gz", sha256 = "116a98a8424742df2fb747aec26f6680a52fc1d4dbbc044cd7c6a3fe2d8c0155", format = "tar.gz" } }
+native = [
+  { file = { source = "bin/node", output = "libnode_exec.so" } },
+  { file = { source = "lib/libc++_shared.so", output = "libc++_shared.so" } },
+  { file = { source = "lib/libcares.so", output = "libcares.so" } },
+  { file = { source = "lib/legacy.so", output = "liblegacy.so" } },
+]
+assets = [
+  { tree = { source = "lib/node_modules", destination = "node/25.2.1/lib/node_modules" } },
+]
+commands = [
+  { aliases = ["node"], target = { native = "libnode_exec.so" } },
+  { aliases = ["npm"], target = { native = "libnode_exec.so" }, arguments = [
+      { asset = "node/25.2.1/lib/node_modules/npm/bin/npm-cli.js" },
+  ] },
+  { aliases = ["npx"], target = { native = "libnode_exec.so" }, arguments = [
+      { asset = "node/25.2.1/lib/node_modules/npm/bin/npx-cli.js" },
+  ] },
+]
+
+[components.environment.fixed]
+NODE_OPTIONS = "--preserve-symlinks"
+
+[components.environment.paths]
+NATIVE_LIB_DIR = { native = true }
+NODE_PATH = { asset = "node/25.2.1/lib/node_modules" }
+
+[components.environment.prepend_paths]
+LD_LIBRARY_PATH = [{ native = true }]

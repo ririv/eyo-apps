@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity android:name=".debug.FloatingApprovalMockActivity" android:exported="true"
+            android:excludeFromRecents="true" android:launchMode="singleTop" />
+    </application>
+</manifest>

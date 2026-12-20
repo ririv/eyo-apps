@@ -1,0 +1,15 @@
+diff --git a/src/vulkan/wsi/wsi_common.c b/src/vulkan/wsi/wsi_common.c
+index 0964d2a7a99..5ffa2511b93 100644
+--- a/src/vulkan/wsi/wsi_common.c
++++ b/src/vulkan/wsi/wsi_common.c
+@@ -3276,5 +3276,10 @@ wsi_create_buffer_blit_context(const struct wsi_swapchain *chain,
+ static void
+ wsi_label_cmd_buffer(const struct wsi_device *wsi, VkDevice device, VkCommandBuffer cmd_buffer, const char *name)
+ {
++#ifdef __TERMUX__
++   /* Android 私有 Vulkan loader 可能声明 VK_EXT_debug_utils，却没有提供
++    * 可调用的设备分发表入口。调试标签是可选能力，不能阻断 CPU-present。 */
++   return;
++#endif
+    if (!wsi->SetDebugUtilsObjectNameEXT)
+       return;

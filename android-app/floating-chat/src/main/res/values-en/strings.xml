@@ -1,0 +1,19 @@
+<resources>
+    <string name="floating_chat_select_conversation">Choose chat</string>
+    <string name="floating_chat_search_conversation">Search chats</string>
+    <string name="floating_chat_new_conversation">New chat</string>
+    <string name="floating_chat_no_conversations">No matching chats</string>
+    <string name="floating_chat_channel">Floating assistant</string>
+    <string name="floating_chat_notification">Eyo floating assistant is active</string>
+    <string name="floating_chat_close">Close floating assistant</string>
+    <string name="floating_chat_permission">Allow display over other apps, then choose Float again</string>
+    <string name="floating_chat_failed">Could not open floating chat. Please try again.</string>
+    <string name="floating_question_previous">Previous question</string>
+    <string name="floating_question_next">Next question</string>
+    <string name="floating_question_position">%1$d / %2$d</string>
+    <string name="floating_command_expand">View command</string>
+    <string name="floating_command_collapse">Hide command</string>
+    <string name="floating_command_directory">Working directory: %1$s</string>
+    <string name="floating_command_launch_text">Full launch command</string>
+    <string name="floating_command_highlight_unavailable">Syntax highlighting unavailable</string>
+</resources>

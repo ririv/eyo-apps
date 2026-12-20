@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name=".GodotPackPickerActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+        <activity
+            android:name=".GodotPlayerActivity"
+            android:icon="@drawable/godot_player_icon"
+            android:label="Godot"
+            android:configChanges="layoutDirection|locale|orientation|keyboardHidden|screenSize|smallestScreenSize|density|keyboard|navigation|screenLayout|uiMode"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:process=":godot_player"
+            android:taskAffinity="${applicationId}.godot_player"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen" />
+        <!-- 预览即使没有主屏播放器也会创建 Android 任务。排除最近任务只隐藏系统卡片，不禁止系统搬屏。 -->
+        <activity
+            android:name=".GodotPreviewActivity"
+            android:icon="@drawable/godot_player_icon"
+            android:label="Godot"
+            android:configChanges="layoutDirection|locale|orientation|keyboardHidden|screenSize|smallestScreenSize|density|keyboard|navigation|screenLayout|uiMode|colorMode|touchscreen"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:process=":godot_preview"
+            android:taskAffinity="${applicationId}.godot_preview"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen" />
+    </application>
+</manifest>

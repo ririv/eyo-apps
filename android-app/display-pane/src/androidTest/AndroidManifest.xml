@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:name="com.ririv.infinity.displaypane.RetainedBrowserTestApplication">
+        <activity android:name="com.ririv.infinity.displaypane.VirtualDisplayTouchHostActivity" android:exported="false" />
+        <activity android:name="com.ririv.infinity.displaypane.VirtualDisplayTouchTargetActivity"
+            android:process=":multitouch_target" android:exported="false" />
+        <service android:name="com.ririv.infinity.displaypane.RetainedBrowserTestService"
+            android:process=":browser_test" android:exported="false" />
+    </application>
+</manifest>

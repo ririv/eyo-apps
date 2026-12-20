@@ -1,0 +1,211 @@
+{
+  "https://raw.githubusercontent.com/nodejs/node/v25.2.1/LICENSE": {
+    "file": "nodejs.txt",
+    "packages": ["nodejs-25.2.1"]
+  },
+  "https://raw.githubusercontent.com/holzschu/bc/v1.0/LICENSE.md": {
+    "file": "bc_ios.txt",
+    "packages": [
+      "bc_ios"
+    ]
+  },
+  "https://raw.githubusercontent.com/pnggroup/libpng/v1.6.37/LICENSE": {
+    "file": "libpng.txt",
+    "packages": [
+      "libpng"
+    ]
+  },
+  "https://raw.githubusercontent.com/curl/curl/curl-8_1_2/COPYING": {
+    "file": "curl_ios.txt",
+    "packages": [
+      "curl_ios"
+    ]
+  },
+  "https://raw.githubusercontent.com/harfbuzz/harfbuzz/2.6.8/COPYING": {
+    "file": "harfbuzz.txt",
+    "packages": [
+      "harfbuzz"
+    ]
+  },
+  "https://raw.githubusercontent.com/freetype/freetype/VER-2-10-2/docs/FTL.TXT": {
+    "file": "freetype.txt",
+    "packages": [
+      "freetype"
+    ]
+  },
+  "https://raw.githubusercontent.com/unicode-org/icu/release-78.1/LICENSE": {
+    "file": "icu.txt",
+    "packages": [
+      "deno_core_icudata-0.78.0"
+    ]
+  },
+  "https://raw.githubusercontent.com/microsoft/mxc/c66201839d63cae2239db5e92f1f1d6076cf5181/LICENSE.md": {
+    "file": "mxc.txt",
+    "packages": [
+      "mxc-sdk-1.1.0"
+    ]
+  },
+  "https://raw.githubusercontent.com/FFmpeg/FFmpeg/n5.0.1/COPYING.LGPLv2.1": {
+    "file": "LGPL-2.1.txt",
+    "packages": [
+      "ffmpeg"
+    ]
+  },
+  "https://raw.githubusercontent.com/danielzfranklin/drm-fourcc-rs/master/LICENSE": {
+    "file": "MIT.txt",
+    "packages": [
+      "drm-fourcc-2.2.0",
+      "debugserver-types-0.5.0",
+      "deno_core_icudata-0.78.0",
+      "objc2-0.6.3",
+      "objc2-foundation-0.3.2",
+      "objc2-encode-4.1.0",
+      "block2-0.6.2"
+    ]
+  },
+  "https://raw.githubusercontent.com/madsmtm/objc2/b4167b582b2f75f9a1be75495c41b765344fd03c/LICENSE.md": {
+    "file": "objc2.txt",
+    "packages": [
+      "objc2-0.6.3",
+      "block2-0.6.2"
+    ]
+  },
+  "https://raw.githubusercontent.com/madsmtm/objc2/7b1abfd750a2cacaea71d6a56ecfb83cb7de560b/LICENSE.md": {
+    "file": "objc2.txt",
+    "packages": [
+      "objc2-foundation-0.3.2"
+    ]
+  },
+  "https://raw.githubusercontent.com/madsmtm/objc2/8d214f5477365ffcbcbb7de058c86ed9a518efb7/LICENSE.md": {
+    "file": "objc2.txt",
+    "packages": [
+      "objc2-encode-4.1.0"
+    ]
+  },
+  "https://raw.githubusercontent.com/rust-bakery/cookie-factory/d36b805dbd7dd65f2df947235c5bcc573afe2c76/LICENSES/MIT.txt": {
+    "file": "cookie-factory.txt",
+    "packages": [
+      "cookie-factory-0.3.3"
+    ]
+  },
+  "https://raw.githubusercontent.com/MuntashirAkon/libadb-android/3.1.1/README.md": {
+    "file": "libadb-android.txt",
+    "packages": [
+      "com.github.MuntashirAkon:libadb-android:3.1.1"
+    ]
+  },
+  "https://raw.githubusercontent.com/Nugine/simd/d74c030d9dc4f3cae02146d1f497ff62726ef09a/LICENSE": {
+    "file": "simd.txt",
+    "packages": [
+      "base64-simd-0.8.0",
+      "vsimd-0.8.0"
+    ]
+  },
+  "https://raw.githubusercontent.com/Michael-F-Bryan/include_dir/d742c6fffce99ee89da91b934e7ce6fb2a82680c/LICENSE": {
+    "file": "include_dir.txt",
+    "packages": [
+      "include_dir-0.7.4"
+    ]
+  },
+  "https://raw.githubusercontent.com/messense/jieba-rs/3a0d75cf7455e2006330a5b4e94156da272cd7b9/LICENSE": {
+    "file": "jieba-rs.txt",
+    "packages": [
+      "jieba-rs-0.11.0"
+    ]
+  },
+  "https://raw.githubusercontent.com/hyperium/tonic/ed4bafc35af7a284357cf4e77e26b9c3eb0266ca/LICENSE": {
+    "file": "tonic.txt",
+    "packages": [
+      "tonic-prost-0.14.3"
+    ]
+  },
+  "https://raw.githubusercontent.com/tree-sitter/tree-sitter/da6fe9beb4f7f67beb75914ca8e0d48ae48d6406/LICENSE": {
+    "file": "tree-sitter.txt",
+    "packages": [
+      "tree-sitter-0.25.10"
+    ]
+  },
+  "https://raw.githubusercontent.com/Aleph-Alpha/ts-rs/1dce5297090804082e9639d2b7d851ba815aa359/LICENSE": {
+    "file": "ts-rs.txt",
+    "packages": [
+      "ts-rs-11.1.0"
+    ]
+  },
+  "https://raw.githubusercontent.com/mozilla/uniffi-rs/309762f55db3f0548194a9ceba3027fa64b18a93/LICENSE": {
+    "file": "uniffi-rs.txt",
+    "packages": [
+      "uniffi-0.31.0",
+      "uniffi_bindgen-0.31.0",
+      "uniffi_core-0.31.0",
+      "uniffi_meta-0.31.0",
+      "uniffi_pipeline-0.31.0",
+      "uniffi_udl-0.31.0"
+    ]
+  },
+  "https://raw.githubusercontent.com/mozilla/uniffi-rs/05b45b110f652d58d94c653992aeb3adc3a094f4/LICENSE": {
+    "file": "uniffi-rs.txt",
+    "packages": [
+      "uniffi-0.31.2",
+      "uniffi_bindgen-0.31.2",
+      "uniffi_core-0.31.2",
+      "uniffi_meta-0.31.2",
+      "uniffi_pipeline-0.31.2",
+      "uniffi_udl-0.31.2"
+    ]
+  },
+  "https://raw.githubusercontent.com/bcgit/bc-java/r1rv81/LICENSE.html": {
+    "file": "bc-java.txt",
+    "packages": [
+      "org.bouncycastle:bcpkix-jdk15to18:1.81",
+      "org.bouncycastle:bcprov-jdk15to18:1.81",
+      "org.bouncycastle:bcutil-jdk15to18:1.81"
+    ]
+  },
+  "https://raw.githubusercontent.com/openssl/openssl/OpenSSL_1_1_1w/LICENSE": {
+    "file": "openssl.txt",
+    "packages": [
+      "openssl"
+    ]
+  },
+  "https://raw.githubusercontent.com/libssh2/libssh2/libssh2-1.11.0/COPYING": {
+    "file": "libssh2.txt",
+    "packages": [
+      "libssh2"
+    ]
+  },
+  "https://raw.githubusercontent.com/akuleshov7/ktoml/v0.7.1/LICENSE": {
+    "file": "ktoml.txt",
+    "packages": [
+      "com.akuleshov7:ktoml-core-jvm:0.7.1",
+      "com.akuleshov7:ktoml-file-jvm:0.7.1",
+      "com.akuleshov7:ktoml-source-jvm:0.7.1"
+    ]
+  },
+  "https://raw.githubusercontent.com/RikkaApps/Shizuku-API/master/LICENSE": {
+    "file": "Shizuku-API.txt",
+    "packages": [
+      "dev.rikka.shizuku:aidl:13.1.5",
+      "dev.rikka.shizuku:api:13.1.5",
+      "dev.rikka.shizuku:provider:13.1.5",
+      "dev.rikka.shizuku:shared:13.1.5"
+    ]
+  },
+  "https://raw.githubusercontent.com/MuntashirAkon/spake2-java/master/LICENSE": {
+    "file": "spake2-java.txt",
+    "packages": [
+      "com.github.MuntashirAkon.spake2-java:spake2-android:2.2.1"
+    ]
+  },
+  "https://raw.githubusercontent.com/holzschu/network_ios/v0.3/LICENSE": {
+    "file": "network_ios.txt",
+    "packages": [
+      "network_ios"
+    ]
+  },
+  "https://raw.githubusercontent.com/FFmpeg/FFmpeg/n5.0.1/COPYING.GPLv3": {
+    "file": "GPL-3.0.txt",
+    "packages": [
+      "GPL-3.0"
+    ]
+  }
+}

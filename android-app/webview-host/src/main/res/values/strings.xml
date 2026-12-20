@@ -1,0 +1,4 @@
+<resources>
+    <string name="web_ui_renderer_unavailable">The page display process has stopped.</string>
+    <string name="web_ui_restore_page">Restore page</string>
+</resources>

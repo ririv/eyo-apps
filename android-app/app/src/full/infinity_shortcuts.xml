@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+@editorShortcut@
+    <shortcut
+        android:shortcutId="godot_player"
+        android:icon="@android:drawable/ic_media_play"
+        android:shortcutShortLabel="@string/godot_player_shortcut">
+        <intent
+            android:action="com.ririv.infinity.PLAY_GODOT_PACK"
+            android:targetPackage="@applicationId@"
+            android:targetClass="com.ririv.infinity.GodotPlayerShortcutActivity" />
+    </shortcut>
+</shortcuts>

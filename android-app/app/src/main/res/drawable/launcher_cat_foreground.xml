@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 对齐 iOS 图标在可见区域内的左下构图。比例以 Android 的整个前景图层为基准，左侧负值把猫往左移。 -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/launcher_cat"
+    android:insetLeft="-6%"
+    android:insetTop="2%"
+    android:insetRight="12.5%"
+    android:insetBottom="4.5%" />

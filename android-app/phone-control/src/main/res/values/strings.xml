@@ -1,0 +1,3 @@
+<resources>
+    <string name="phone_accessibility_description">Lets the agent take main-screen screenshots, read visible controls in the active app, and tap or swipe after you select Accessibility in Eyo and allow phone control.</string>
+</resources>

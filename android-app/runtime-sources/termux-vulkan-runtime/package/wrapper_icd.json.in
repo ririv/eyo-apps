@@ -1,0 +1,7 @@
+{
+  "file_format_version": "1.0.1",
+  "ICD": {
+    "library_path": "@TERMUX_PREFIX@/lib/infinity-vulkan-runtime/lib/libvulkan_wrapper.so",
+    "api_version": "1.3.359"
+  }
+}

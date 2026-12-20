@@ -1,0 +1,10 @@
+// 仅供发布时生成可重新组合的应用 DEX。保留编译依赖，不打包 SPAKE2。
+gradle.beforeProject { project ->
+    if (project.path == ':app') {
+        project.configurations.configureEach { configuration ->
+            if (configuration.name == 'fullReleaseRuntimeClasspath') {
+                configuration.exclude group: 'com.github.MuntashirAkon.spake2-java', module: 'spake2-android'
+            }
+        }
+    }
+}

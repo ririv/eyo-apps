@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="godot_pack_loading">正在打开 Godot 项目包</string>
+    <string name="godot_pack_invalid">请选择 Godot 的 .pck 项目包。</string>
+    <string name="godot_pack_read_error">无法读取 Godot 项目包。</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path
+        name="device_api_photos"
+        path="device-api/photos/" />
+    <cache-path
+        name="device_api_videos"
+        path="device-api/videos/" />
+</paths>

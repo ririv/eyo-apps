@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Eyo</string>
+    <string name="app_name_debug" translatable="false">Eyo Debug</string>
+    <string name="app_name_debug_server" translatable="false">Eyo Debug Server</string>
+</resources>

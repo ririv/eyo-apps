@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application
+        android:name=".RuntimeProviderApplication"
+        android:allowBackup="false"
+        android:extractNativeLibs="true"
+        android:label="Eyo Runtime">
+        <service
+            android:name=".RuntimeProviderExecutionService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.ririv.infinity.runtimeprovider.action.BIND_EXECUTION_PROVIDER" />
+            </intent-filter>
+        </service>
+        <service
+            android:name=".RuntimeProviderControlService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.ririv.infinity.runtimeprovider.action.BIND_CONTROL_PROVIDER" />
+            </intent-filter>
+        </service>
+        <service
+            android:name=".RuntimeProviderWaylandService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.ririv.infinity.runtimeprovider.action.BIND_WAYLAND_PROVIDER" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

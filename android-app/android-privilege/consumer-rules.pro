@@ -1,0 +1,3 @@
+-keep class com.ririv.infinity.androidprivilege.DisplayUserService { *; }
+-keep class com.ririv.infinity.androidprivilege.DisplayInputServer { public static void main(java.lang.String[]); }
+-keep class com.ririv.infinity.androidprivilege.DisplayPrivilegeServer { public static void main(java.lang.String[]); }

@@ -1,0 +1,5 @@
+Godot Engine 图标
+著作权：Andrea Calabró，2017
+许可：Creative Commons Attribution 4.0 International（https://creativecommons.org/licenses/by/4.0/）
+来源：https://github.com/godotengine/godot/blob/master/misc/logo/icon.svg
+修改：转换为 Android VectorDrawable，保持原图构成和颜色。

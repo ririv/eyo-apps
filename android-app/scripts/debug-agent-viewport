@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+action="com.ririv.infinity.debug.AGENT_VIEWPORT"
+package_name="${AGENT_VIEWPORT_DEBUG_PACKAGE:-com.ririv.infinity}"
+command_name="${1:-show}"
+thread_id="${AGENT_VIEWPORT_DEBUG_THREAD_ID:-}"
+
+send_broadcast() {
+  if [[ -n "$thread_id" ]]; then
+    adb shell am broadcast "$@" --es threadId "$thread_id"
+  else
+    adb shell am broadcast "$@"
+  fi
+}
+
+adb get-state >/dev/null
+adb shell monkey -p "$package_name" -c android.intent.category.LAUNCHER 1 >/dev/null
+sleep 1
+
+case "$command_name" in
+  show)
+    panel="${2:-composer}"
+    url="${3:-file:///android_asset/agent-viewport-debug.html}"
+    send_broadcast -a "$action" -p "$package_name" \
+      --es command show --es panel "$panel" --es url "$url"
+    ;;
+  wayland)
+    panel="${2:-composer}"
+    send_broadcast -a "$action" -p "$package_name" \
+      --es command show-wayland --es panel "$panel"
+    ;;
+  panel)
+    panel="${2:?用法: debug-agent-viewport panel icon|composer|currentTurn}"
+    send_broadcast -a "$action" -p "$package_name" \
+      --es command panel --es panel "$panel"
+    ;;
+  windowed|remove)
+    send_broadcast -a "$action" -p "$package_name" \
+      --es command "$command_name"
+    ;;
+  *)
+    echo "用法: debug-agent-viewport show [icon|composer|currentTurn] [url]" >&2
+    echo "      debug-agent-viewport wayland [icon|composer|currentTurn]" >&2
+    echo "      debug-agent-viewport panel icon|composer|currentTurn" >&2
+    echo "      debug-agent-viewport windowed|remove" >&2
+    echo "可通过 AGENT_VIEWPORT_DEBUG_THREAD_ID 指定调试会话。" >&2
+    exit 2
+    ;;
+esac

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="godot_editor_shortcut">Godot Editor</string>
+    <string name="godot_player_shortcut">Play Godot Pack</string>
+</resources>

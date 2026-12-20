@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="godot_pack_loading">Opening Godot project pack</string>
+    <string name="godot_pack_invalid">Select a Godot .pck project pack.</string>
+    <string name="godot_pack_read_error">Could not read the Godot project pack.</string>
+</resources>

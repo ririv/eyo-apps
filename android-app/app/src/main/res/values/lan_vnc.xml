@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lan_vnc_title">Local network remote desktop</string>
+    <string name="lan_vnc_searching">Looking for screen sharing devices…</string>
+    <string name="lan_vnc_browse_failed">Could not find local network devices.</string>
+    <string name="lan_vnc_resolving">Finding the address for %1$s…</string>
+    <string name="lan_vnc_resolve_failed">Could not read the device address.</string>
+    <string name="lan_vnc_address">Host address</string>
+    <string name="lan_vnc_port">Port</string>
+    <string name="lan_vnc_next">Continue</string>
+    <string name="lan_vnc_empty">No screen sharing devices found yet.</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="web_ui_renderer_unavailable">页面显示进程已退出。</string>
+    <string name="web_ui_restore_page">恢复页面</string>
+</resources>

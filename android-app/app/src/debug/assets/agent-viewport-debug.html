@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>副屏调试</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: system-ui, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        color: #eef4ff;
+        background:
+          radial-gradient(circle at 20% 18%, #3b82f688, transparent 34%),
+          radial-gradient(circle at 82% 72%, #8b5cf688, transparent 38%),
+          linear-gradient(145deg, #111827, #172554 55%, #312e81);
+      }
+      main {
+        width: min(88vw, 680px);
+        padding: 28px;
+        border: 1px solid #ffffff33;
+        border-radius: 28px;
+        background: #0f172ab8;
+        box-shadow: 0 28px 80px #02061788;
+        backdrop-filter: blur(18px);
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(28px, 7vw, 52px);
+      }
+      p {
+        margin: 8px 0;
+        color: #cbd5e1;
+        line-height: 1.65;
+      }
+      button, input, select {
+        width: 100%;
+        margin-top: 22px;
+        padding: 16px 20px;
+        border: 0;
+        border-radius: 18px;
+        color: #172554;
+        background: #f8fafc;
+        font: inherit;
+        font-weight: 700;
+      }
+      #status {
+        min-height: 1.5em;
+        color: #bfdbfe;
+      }
+      label { display: block; margin-top: 18px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>副屏调试页</h1>
+      <p>页面底部是原生浏览器工具栏；Agent 气泡与输入栏由宿主单独呈现。</p>
+      <p>点击这张卡片或按钮，可以验证透明区域是否正确穿透到副屏。</p>
+      <button id="counter" type="button">副屏点击计数：0</button>
+      <label for="draft">输入法测试（仅保留在本页，不发送）</label>
+      <input id="draft" type="text" autocomplete="off" placeholder="点击输入，验证系统键盘" />
+      <label for="single-choice">原生单选弹窗</label>
+      <select id="single-choice">
+        <option value="first">选项一</option>
+        <option value="second">选项二</option>
+        <option value="third">选项三</option>
+      </select>
+      <label for="multiple-choice">原生多选弹窗</label>
+      <select id="multiple-choice" multiple size="1">
+        <option value="alpha">测试甲</option>
+        <option value="beta">测试乙</option>
+        <option value="gamma">测试丙</option>
+      </select>
+      <p id="status">等待触摸…</p>
+    </main>
+    <script>
+      let count = 0;
+      const counter = document.querySelector('#counter');
+      const status = document.querySelector('#status');
+      counter.addEventListener('click', () => {
+        count += 1;
+        counter.textContent = `副屏点击计数：${count}`;
+      });
+      document.addEventListener('pointerdown', (event) => {
+        status.textContent = `副屏收到触摸：${Math.round(event.clientX)}, ${Math.round(event.clientY)}`;
+      });
+    </script>
+  </body>
+</html>

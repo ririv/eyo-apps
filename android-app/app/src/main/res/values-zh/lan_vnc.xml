@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lan_vnc_title">局域网远程桌面</string>
+    <string name="lan_vnc_searching">正在查找屏幕共享设备…</string>
+    <string name="lan_vnc_browse_failed">无法查找局域网设备。</string>
+    <string name="lan_vnc_resolving">正在读取 %1$s 的地址…</string>
+    <string name="lan_vnc_resolve_failed">无法读取设备地址。</string>
+    <string name="lan_vnc_address">主机地址</string>
+    <string name="lan_vnc_port">端口</string>
+    <string name="lan_vnc_next">继续</string>
+    <string name="lan_vnc_empty">尚未发现屏幕共享设备。</string>
+</resources>
